@@ -1,0 +1,13 @@
+[package]
+name = "spacetopo-mac"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rayon.workspace = true
+spacetopo-core = { path = "../spacetopo-core" }
+thiserror.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+libc = "0.2"
+trash = "5"

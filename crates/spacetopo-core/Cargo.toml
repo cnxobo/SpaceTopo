@@ -1,0 +1,9 @@
+[package]
+name = "spacetopo-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+bitflags.workspace = true
+blake3 = "1.5"
+rayon.workspace = true

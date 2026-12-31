@@ -1,0 +1,10 @@
+[package]
+name = "spacetopo-win"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rayon.workspace = true
+spacetopo-core = { path = "../spacetopo-core" }
+thiserror.workspace = true
+windows-sys.workspace = true

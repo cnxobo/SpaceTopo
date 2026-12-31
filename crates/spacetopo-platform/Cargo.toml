@@ -1,0 +1,14 @@
+[package]
+name = "spacetopo-platform"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+spacetopo-core = { path = "../spacetopo-core" }
+thiserror.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+spacetopo-win = { path = "../spacetopo-win" }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+spacetopo-mac = { path = "../spacetopo-mac" }

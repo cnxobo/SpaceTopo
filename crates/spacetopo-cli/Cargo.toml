@@ -1,0 +1,8 @@
+[package]
+name = "spacetopo-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+spacetopo-core = { path = "../spacetopo-core" }
+spacetopo-platform = { path = "../spacetopo-platform" }
